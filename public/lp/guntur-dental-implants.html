@@ -11,7 +11,20 @@
 @media(max-width:850px){.top .wrap{height:72px}.logo{width:180px}.location{display:none}.top-right{gap:8px}.hero .wrap{grid-template-columns:1fr;gap:27px}.hero{padding:35px 0 38px}.hero h1{font-size:clamp(41px,9vw,65px)}.visual{min-height:380px}.visual>img{height:380px}.strip .wrap{display:grid;grid-template-columns:1fr 1fr;gap:18px}.form-grid,.care-grid{grid-template-columns:1fr;gap:28px}.cards{grid-template-columns:1fr 1fr}.section{padding:49px 0}.clinic-image{height:255px}.footer .wrap{flex-direction:column;align-items:flex-start}}
 @media(max-width:560px){.wrap{width:calc(100% - 32px)}.top .wrap{height:66px;gap:7px}.logo{width:148px}.tel{display:none}.lang button{padding:7px 10px}.hero{padding-top:28px}.hero .intro{font-size:15px}.hero h1{margin:17px 0 14px;font-size:47px}.hero .tag{font-size:10px}.offer{padding:16px}.offer strong{font-size:18px}.offer-icon{width:39px;height:39px}.hero-links{gap:13px;margin-top:19px}.hero-links a:first-child{padding:13px 16px}.hero-links a{font-size:13px}.visual{min-height:310px;border-radius:18px}.visual>img{height:310px}.overlay{left:9px;right:9px;bottom:9px;padding:9px}.overlay img{width:58px;height:58px}.overlay b{font-size:15px}.overlay span{font-size:11px}.fact strong{font-size:14px}.fact span{font-size:11px}.fact .icon{width:32px;height:32px}.section{padding:43px 0}.request{padding:20px}.form-row{grid-template-columns:1fr;gap:0}.cards{grid-template-columns:1fr;gap:14px}.card img{height:155px}.footer{padding-bottom:100px}.mobile-bar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:10;gap:10px;background:#fff;padding:11px 16px calc(11px + env(safe-area-inset-bottom));box-shadow:0 -5px 25px #17375020}.mobile-bar a{width:50%;text-align:center;border:1px solid var(--blue);padding:13px 8px;color:var(--blue);font-size:13px;font-weight:700;border-radius:9px}.mobile-bar a:last-child{background:var(--blue);color:#fff}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-html[lang=te] .hero h1,html[lang=te] .section h2{letter-spacing:-.01em;line-height:1.22}html[lang=te] .hero h1{font-size:clamp(36px,5.4vw,66px)}
+/* Self-hosted Telugu typefaces: Anek display + Noto Sans text. No third-party font requests. */
+@font-face{font-family:"Smile Telugu Display";src:url("/fonts/telugu/AnekTelugu.woff") format("woff");font-style:normal;font-weight:100 800;font-display:swap}
+@font-face{font-family:"Smile Telugu Text";src:url("/fonts/telugu/NotoSansTelugu.woff") format("woff");font-style:normal;font-weight:100 900;font-display:swap}
+html[lang="te"] body{font-family:"Smile Telugu Text","Noto Sans Telugu",sans-serif;font-weight:450;line-height:1.7;font-synthesis:none}
+html[lang="te"] .hero h1,html[lang="te"] .section h2,html[lang="te"] .request h3,html[lang="te"] .card h3,html[lang="te"] .offer strong{font-family:"Smile Telugu Display","Noto Sans Telugu",sans-serif;font-weight:720;letter-spacing:normal;line-height:1.23}
+html[lang="te"] .hero h1{font-size:clamp(37px,5.6vw,68px);line-height:1.15;margin:20px 0 18px}
+html[lang="te"] .section h2{font-size:clamp(29px,3.4vw,45px);line-height:1.28}
+html[lang="te"] .hero .intro,html[lang="te"] .section .lead,html[lang="te"] .card p,html[lang="te"] .faq p{line-height:1.85}
+html[lang="te"] .eyebrow,html[lang="te"] .tag,html[lang="te"] .offer small{letter-spacing:normal;text-transform:none;font-weight:650}
+html[lang="te"] .offer strong{font-size:clamp(21px,2.4vw,28px)}
+html[lang="te"] .offer p,html[lang="te"] .consent,html[lang="te"] .notice,html[lang="te"] .tiny,html[lang="te"] .request .small{line-height:1.65}
+html[lang="te"] .hero-links a,html[lang="te"] .submit,html[lang="te"] .mobile-bar a,html[lang="te"] .field,html[lang="te"] .faq summary{font-weight:650;line-height:1.5}
+html .lang button[data-lang="te"]{font-family:"Smile Telugu Text","Noto Sans Telugu",sans-serif;font-weight:650;line-height:1.25}
+@media(max-width:560px){html[lang="te"] .hero h1{font-size:clamp(36px,9.2vw,45px);line-height:1.18}html[lang="te"] .section h2{font-size:30px;line-height:1.28}html[lang="te"] .hero .intro{font-size:15px}html[lang="te"] .offer strong{font-size:22px}html[lang="te"] .hero-links a{font-size:13px}html[lang="te"] .mobile-bar a{font-size:12px}}
 </style>
 </head>
 <body>
